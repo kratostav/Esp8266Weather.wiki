@@ -8,8 +8,9 @@ Providing more Sensors is planned.
 
 1. [Installation](https://github.com/kratostav/Esp8266Manager/wiki/Installation)
 2. [Configuration](https://github.com/kratostav/Esp8266Manager/wiki/Configuration)
-3. [Creating Tokens](https://github.com/kratostav/Esp8266Manager/wiki/Creating-Tokens)
-4. [Authentication](https://github.com/kratostav/Esp8266Manager/wiki/Authentication)
+3. [Cron](https://github.com/kratostav/Esp8266Manager/wiki/Cron)
+4. [Standard Users](https://github.com/kratostav/Esp8266Manager/wiki/User)
+5. [Raspberry Pi](https://github.com/kratostav/Esp8266Manager/wiki/Rpi)
 
 
 
