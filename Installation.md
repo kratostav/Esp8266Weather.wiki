@@ -2,7 +2,7 @@
 
 * Raspberry PI
 
- There is Setup script on [Gist](https://gist.github.com/kratostav/475dfb2344967bac6e9a2860472081e9). With this the Web-service could easy be installed on a clean new Raspian installation.
+ There is a Setup script on [Gist](https://gist.github.com/kratostav/475dfb2344967bac6e9a2860472081e9). With this the Web-service could easy be installed on a clean new Raspian installation.
 
 * Manual Installation
 
