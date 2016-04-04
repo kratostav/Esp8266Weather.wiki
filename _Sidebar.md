@@ -1,5 +1,3 @@
 1. [Installation](https://github.com/kratostav/Esp8266Manager/wiki/Installation)
-2. [Configuration](https://github.com/kratostav/Esp8266Manager/wiki/Configuration)
-3. [Cron](https://github.com/kratostav/Esp8266Manager/wiki/Cron)
 4. [Standard Users](https://github.com/kratostav/Esp8266Manager/wiki/User)
 5. [Raspberry Pi](https://github.com/kratostav/Esp8266Manager/wiki/Rpi)
